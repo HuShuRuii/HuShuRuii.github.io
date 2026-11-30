@@ -4,6 +4,8 @@ import shutil, subprocess, sys, tempfile
 ROOT=Path(__file__).resolve().parent
 
 def run(*args, cwd=ROOT, capture=False):
+ if args[0]=='git':
+  args=('git','-c','credential.helper=','-c','credential.helper=!gh auth git-credential',*args[1:])
  return subprocess.run(args,cwd=cwd,check=True,text=True,stdout=subprocess.PIPE if capture else None)
 
 run(sys.executable,str(ROOT/'build.py'))
