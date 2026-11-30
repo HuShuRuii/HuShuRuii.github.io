@@ -58,13 +58,13 @@ pages:
       file: _content/shelf.html
 style:
   colors:
-    paper: '#f7f7f2'
-    paper_low: '#ededE6'
-    ink: '#202723'
-    muted: '#626a63'
-    accent: '#355845'
-    honey: '#e5e8db'
-    rule: '#d4d8cd'
+    paper: '#e8e6d9'
+    paper_low: '#dedecf'
+    ink: '#283027'
+    muted: '#62695c'
+    accent: '#526448'
+    honey: '#d9d8bf'
+    rule: '#c5c8b6'
   layout:
     prose_width: 76ch
     about_gap: 72px
@@ -73,15 +73,32 @@ style:
     body_mobile_size: 16px
 custom:
   css: [/css/personal.css]
+  before_content: |
+    <p class="home-kicker">Hong Kong <span>/</span> Quant &amp; macro</p>
   after_content: |
+    <aside class="home-margin" aria-label="Current focus">
+      <span class="margin-label">Studies</span>
+      <p>Quantitative Finance<br>Mathematics</p>
+      <span class="margin-label">Interests</span>
+      <p>Systematic strategies<br>Macro research</p>
+      <span class="margin-foot">HKUST · Class of 2028</span>
+    </aside>
     <section class="background-strip shell" aria-label="Education and experience">
       <div class="background-caption">Education &amp; experience</div>
+      <a class="background-org" href="/about/#education-heading">
+        <img class="background-logo zhenhai-logo" src="/images/marks/zhenhai.png" alt="Zhenhai High School" width="250" height="43">
+        <span>Zhejiang Gaokao · 695</span>
+      </a>
       <a class="background-org" href="/about/#education-heading">
         <img class="background-logo hkust-logo" src="/images/marks/hkust.svg" alt="HKUST" width="187" height="60">
         <span>Quantitative Finance &amp; Mathematics</span>
       </a>
       <a class="background-org" href="/about/#experience-heading">
-        <span class="junson-wordmark">JUNSON <small>CAPITAL</small></span>
+        <img class="background-logo youmeili-logo" src="/images/marks/youmeili.png" alt="Youmeili Investment" width="203" height="183">
+        <span>Quantitative Strategy Intern · 2026</span>
+      </a>
+      <a class="background-org" href="/about/#experience-heading">
+        <img class="background-logo junson-logo" src="/images/marks/junson.jpg" alt="Junson Capital" width="200" height="200">
         <span>Quantitative Analyst Intern · 2026</span>
       </a>
       <a class="background-org" href="/about/#experience-heading">

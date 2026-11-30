@@ -65,4 +65,17 @@ The ignored `.openai` directory is unrelated to GitHub Pages. The original Pytho
 
 ## Market Thoughts and brand marks
 
-`/markets/` is a dedicated Market Thoughts page. Its content is in `source/_content/markets.html`; it starts empty. The About page uses locally stored SVG marks from the official [HKUST website](https://hkust.edu.hk/) and [Squarepoint website](https://www.squarepoint-capital.com/). Junson and Youmeili use typography rather than unverified logo artwork.
+`/markets/` is a dedicated Market Thoughts page. Its content is in `source/_content/markets.html`; it starts empty. The About page uses locally stored SVG marks from the official [HKUST website](https://hkust.edu.hk/) and [Squarepoint website](https://www.squarepoint-capital.com/). Junson uses the logo shown in its Altss profile; Youmeili uses the artwork linked as its official website icon; Zhenhai uses the school-published logotype. No logo color filters are applied.
+
+
+Logo source record:
+- HKUST: https://hkust.edu.hk/sites/default/files/2024-03/HKUST_logo_1.svg
+- Squarepoint: embedded SVG on https://www.squarepoint-capital.com/
+- Zhenhai: school-published culture page https://www.huijiaoyun.com/index.php?id=356996&r=space/school/content/view&sid= (linked original red/orange logotype)
+- Youmeili: https://ym-fund.com/ (official linked PNG icon)
+- Junson: https://altss.com/profile/junson-capital-cai-kui-family-office (navy/gray logo)
+
+The book shelf lists the supplied second edition of *Fixed Income Relative Value Analysis*, by Doug Huggins and Christian Schaller, with a small cover thumbnail and publisher link. The PDF itself is not included.
+
+
+The visual treatment takes cues from the palette, light, and quiet composition of Andrei Tarkovsky's *Mirror* (1975). It uses CSS surfaces and typography; no film stills are shipped. Logos retain their supplied color artwork.
