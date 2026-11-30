@@ -7,7 +7,12 @@ home:
   footer: true
   title: Hello, I’m
   aside: Shurui.
-  description: Quantitative finance & mathematics at HKUST. A place for research, code, and the things I’m learning along the way.
+  description: Quantitative Finance & Mathematics at HKUST. Interested in quant and macro research, and aspiring to build a career in the hedge fund industry.
+  image:
+    src: /images/research-sketch.svg
+    alt: A conceptual graph of observations, a model curve, and macro cycles.
+    width: 640
+    height: 560
   links:
     - { route: about, label: About & experience, icon: '' }
     - { route: blog, label: Read my notes, icon: '' }
@@ -15,27 +20,28 @@ navigation:
   - { route: home, label: Home }
   - { route: about, label: About & experience }
   - { route: blog, label: Writing }
-  - { route: archives, label: Archive }
 about:
-  title: A little about me.
-  aside: And what I’m working on.
-  introduction: Quantitative finance, mathematics, and curiosity about how things work.
+  title: About me.
+  aside: Quant, macro & what’s next.
+  introduction: Research interests, experience, and the path ahead.
   file: _content/about.html
   profile:
     name: Ben (Shurui) Hu
     facts:
       - { label: Based in, value: Hong Kong }
       - { label: Studying, value: HKUST · Class of 2028 }
-      - { label: Focus, value: Quantitative finance & mathematics }
+      - { label: Interests, value: Quantitative & macro research }
       - { label: Beyond work, value: Chess & tennis }
     contacts:
       - { label: GitHub, url: 'https://github.com/HuShuRuii', value: '@HuShuRuii' }
 listing:
   title: Notes & writing
   title_period: false
-  aside: "A place to think,\nlearn, and connect\nthe dots."
-  aside_note: Learning in progress.
-  signoff: More notes to come.
+  categories: false
+  counts: false
+  aside: ''
+  aside_note: ''
+  signoff: ''
 post:
   categories: true
   reading_note: ''
@@ -54,3 +60,8 @@ style:
     body_mobile_size: 16px
 custom:
   css: [/css/personal.css]
+
+search:
+  enabled: false
+labels:
+  empty: New writing will appear here.

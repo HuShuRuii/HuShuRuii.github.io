@@ -45,7 +45,7 @@ tags: [Notes]
 Write your post here using Markdown.
 ```
 
-The two existing sample posts remain explicitly labeled. Remove `demo: true` and the sample notice when replacing them with your own writing. Create unpublished drafts in `source/_drafts/`, rather than `source/_posts/`. Future posts are excluded until their publication date.
+The blog starts empty. Local search is disabled until there are posts; enable `search.enabled` in `_config.cosmos.yml` when you need it. Create unpublished drafts in `source/_drafts/`, rather than `source/_posts/`. Future posts are excluded until their publication date.
 
 ## Publish
 
