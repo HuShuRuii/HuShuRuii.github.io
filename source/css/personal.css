@@ -98,3 +98,24 @@
 .background-logo.squarepoint-logo{background:#183b52;padding:10px 9px;width:158px;height:48px;object-fit:contain}
 .prose .org-heading .squarepoint-logo{background:#183b52;padding:5px}
 @media(max-width:720px){.background-logo.squarepoint-logo{width:130px;height:40px}}
+
+/* Marks belong to the typography: no plates, white rectangles, or logo cards. */
+.org-logo,.background-logo,.affiliation-mark,.school-mark{background:transparent!important;border:0!important;box-shadow:none!important;filter:none!important;mix-blend-mode:multiply}
+.prose .org-heading .squarepoint-logo{padding:0;background:transparent}
+.school-mark{display:block;position:relative;width:30px;height:30px;flex:0 0 30px;overflow:hidden}
+.school-mark img,.prose .school-mark img{display:block;height:30px;width:auto;max-width:none;margin:0;padding:0}
+.affiliation-lockup{display:flex;align-items:center;gap:10px;min-height:32px}
+.affiliation-lockup strong{font:500 18px/1.3 var(--sans);letter-spacing:-.025em;color:var(--ink)}
+.affiliation-mark{display:block;width:26px;height:30px;object-fit:contain;flex:0 0 26px}
+.affiliation-mark.junson-mark{width:52px;height:22px;flex-basis:52px;object-fit:cover}
+.is-home .background-strip{gap:22px;padding-block:30px 38px}
+.background-org{min-height:78px;gap:16px;justify-content:flex-start}
+.background-org>span:last-child{font-size:13px}
+.prose .org-heading .junson-logo,.prose .org-heading .youmeili-logo{mix-blend-mode:multiply}
+.prose .reading-entry{padding:18px 0;border-bottom:1px solid var(--rule)}
+.prose .reading-entry h3{margin:0 0 5px;font-family:var(--serif);font-size:25px;font-weight:400;line-height:1.3;letter-spacing:-.02em}
+.reading-entry h3 a{text-decoration:none}.reading-entry h3 a:hover{text-decoration:underline}
+.prose .reading-entry p{margin:0;font-size:15px;color:var(--muted)}
+.prose .shelf-note{margin:-10px 0 14px;font-size:15px;color:var(--muted)}
+.shelf-entry{margin-top:26px}
+@media(max-width:720px){.is-home .background-strip{gap:0}.background-org{display:grid;grid-template-columns:160px 1fr;align-items:center;min-height:72px;gap:14px;padding:16px 0}.affiliation-lockup{gap:9px}.affiliation-lockup strong{font-size:17px}.school-mark{width:26px;height:26px;flex-basis:26px}.school-mark img,.prose .school-mark img{height:26px}.affiliation-mark{width:24px;height:26px;flex-basis:24px}.affiliation-mark.junson-mark{width:42px;height:20px;flex-basis:42px}.background-org>span:last-child{font-size:13px}.prose .reading-entry h3{font-size:24px}}

@@ -26,6 +26,7 @@ about:
     name: shuruihu
     facts:
       - { label: Based in, value: Hong Kong }
+      - { label: Places lived, value: 'Ningbo · Hangzhou · Wenzhou · Hong Kong' }
       - { label: Studying, value: HKUST · Class of 2028 }
       - { label: Interests, value: Quantitative & macro research }
       - { label: Beyond work, value: Chess & tennis }
@@ -72,7 +73,7 @@ style:
     body_size: 17px
     body_mobile_size: 16px
 custom:
-  css: [/css/personal.css?v=mirror-1]
+  css: [/css/personal.css?v=mirror-2]
   before_content: |
     <p class="home-kicker">Hong Kong <span>/</span> Quant &amp; macro</p>
   after_content: |
@@ -85,26 +86,12 @@ custom:
     </aside>
     <section class="background-strip shell" aria-label="Education and experience">
       <div class="background-caption">Education &amp; experience</div>
-      <a class="background-org" href="/about/#education-heading">
-        <img class="background-logo zhenhai-logo" src="/images/marks/zhenhai.png" alt="Zhenhai High School" width="250" height="43">
-        <span>Zhejiang Gaokao · 695</span>
-      </a>
-      <a class="background-org" href="/about/#education-heading">
-        <img class="background-logo hkust-logo" src="/images/marks/hkust.svg" alt="HKUST" width="187" height="60">
-        <span>Quantitative Finance &amp; Mathematics</span>
-      </a>
-      <a class="background-org" href="/about/#experience-heading">
-        <img class="background-logo youmeili-logo" src="/images/marks/youmeili.png" alt="Youmeili Investment" width="203" height="183">
-        <span>Quantitative Strategy Intern · 2026</span>
-      </a>
-      <a class="background-org" href="/about/#experience-heading">
-        <img class="background-logo junson-logo" src="/images/marks/junson.jpg" alt="Junson Capital" width="200" height="200">
-        <span>Quantitative Analyst Intern · 2026</span>
-      </a>
-      <a class="background-org" href="/about/#experience-heading">
-        <img class="background-logo squarepoint-logo" src="/images/marks/squarepoint.svg" alt="Squarepoint" width="288" height="68.5">
-        <span>Incoming Quant Research · Summer 2027</span>
-      </a>
+      <a class="background-org" href="/about/#education-heading"><span class="affiliation-lockup"><span class="school-mark" aria-hidden="true"><img src="/images/marks/zhenhai.png" alt="" width="250" height="43"></span><strong>Zhenhai</strong></span><span>Zhejiang Gaokao · 695</span></a>
+      <a class="background-org" href="/about/#education-heading"><span class="affiliation-lockup"><img class="affiliation-mark" src="/images/marks/hkust-symbol.svg" alt="" width="44" height="60"><strong>HKUST</strong></span><span>Quantitative Finance &amp; Mathematics</span></a>
+      <a class="background-org" href="/about/#experience-heading"><span class="affiliation-lockup"><img class="affiliation-mark" src="/images/marks/youmeili.png" alt="" width="203" height="183"><strong>Youmeili</strong></span><span>Quant Strategy · 2026</span></a>
+      <a class="background-org" href="/about/#experience-heading"><span class="affiliation-lockup"><img class="affiliation-mark junson-mark" src="/images/marks/junson.jpg" alt="" width="200" height="200"><strong>Junson</strong></span><span>Quant Analyst · 2026</span></a>
+      <a class="background-org" href="/about/#experience-heading"><span class="affiliation-lockup"><img class="affiliation-mark" src="/images/marks/squarepoint-symbol.svg" alt="" width="58" height="58"><strong>Squarepoint</strong></span><span>Incoming Quant Research · 2027</span></a>
+    </section>
 
 search:
   enabled: false
