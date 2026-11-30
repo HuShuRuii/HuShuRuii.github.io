@@ -1,0 +1,22 @@
+{
+  "name": "shurui-personal-homepage",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Shurui Hu's personal website and blog, using the Cosmos Hexo theme.",
+  "scripts": {
+    "build": "hexo clean && hexo generate && node tools/finish-build.cjs",
+    "dev": "hexo server --ip 127.0.0.1 --port 8765",
+    "new": "hexo new post"
+  },
+  "dependencies": {
+    "hexo": "8.1.2",
+    "hexo-server": "3.0.0",
+    "hexo-theme-cosmos": "file:vendor/hexo-theme-cosmos-1.0.6.tgz"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "hexo": {
+    "version": "8.1.2"
+  }
+}

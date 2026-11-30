@@ -1,8 +1,13 @@
-Title: A small note on C++ move semantics
-Sample: true
-Date: 2026-11-30
-Category: Learning
-Summary: Why a named rvalue reference behaves like an lvalue, and what std::move actually changes.
+---
+title: "A small note on C++ move semantics"
+date: "2026-11-30 12:00:00"
+description: "Why a named rvalue reference behaves like an lvalue, and what std::move actually changes."
+categories: ["Learning"]
+tags: ["Sample"]
+demo: true
+comments: false
+permalink: "writing/2026-11-30-understanding-move/"
+---
 
 *Sample entry — edit this note or replace it with your own writing.*
 

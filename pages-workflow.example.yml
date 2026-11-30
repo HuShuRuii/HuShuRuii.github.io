@@ -1,3 +1,4 @@
+# Optional: requires workflow write permission and Pages source set to GitHub Actions.
 name: Publish homepage
 on:
   push:
@@ -13,11 +14,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-node@v4
         with:
-          python-version: '3.12'
-      - run: pip install -r requirements.txt
-      - run: python build.py
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run build
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:

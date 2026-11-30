@@ -1,8 +1,13 @@
-Title: A little corner for unfinished ideas
-Sample: true
-Date: 2026-11-29
-Category: Personal
-Summary: A starting point for notes, questions, and things worth coming back to.
+---
+title: "A little corner for unfinished ideas"
+date: "2026-11-29 12:00:00"
+description: "A starting point for notes, questions, and things worth coming back to."
+categories: ["Personal"]
+tags: ["Sample"]
+demo: true
+comments: false
+permalink: "writing/2026-11-29-a-place-for-notes/"
+---
 
 *Sample entry — a starting point you can make your own.*
 

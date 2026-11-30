@@ -1,48 +1,64 @@
-# Shurui's personal homepage
+# Shurui Hu's homepage & blog
 
-A responsive personal homepage and Markdown blog, ready for GitHub Pages.
+Website: https://hushuruii.github.io/
 
-## Preview locally
+Built with [Cosmos](https://github.com/cweiai/hexo-theme-cosmos) 1.0.6 and Hexo 8.1.2. The theme is installed from the upstream distribution archive in `vendor/`; its original license and bundled third-party notices are retained. Personal overrides are separate from the theme.
+
+## Set up and preview
+
+Requires Node.js 20+ and Python 3 for the publishing helper.
 
 ```sh
-python3 -m venv .venv
-.venv/bin/pip install -r requirements.txt
-.venv/bin/python build.py
-.venv/bin/python -m http.server 8765 --directory dist
+npm ci
+npm run build
+npm run dev
 ```
 
-Open http://localhost:8765.
+Open http://127.0.0.1:8765. Python is not needed for previewing or building.
+
+## Edit your profile
+
+- `source/_content/about.html`: education, internship and research experience, skills.
+- `_config.cosmos.yml`: cover text, navigation, sidebar profile, theme preferences.
+- `_config.yml`: author, site URL and Hexo settings.
+- `source/css/personal.css`: small site-specific style additions.
+
+The experience summaries follow the supplied CV. Squarepoint is explicitly marked as incoming Summer 2027. The original CV file, telephone number, and email are not included in the public repository.
 
 ## Add a blog post
 
-Create a file in `posts/`, such as `2026-12-01-my-first-post.md`:
+```sh
+npm run new -- "My first post"
+```
+
+Edit the generated Markdown file in `source/_posts/`:
 
 ```markdown
-Title: My first post
-Date: 2026-12-01
-Category: Personal
-Summary: A sentence about this post.
+---
+title: My first post
+date: 2026-12-01 12:00:00
+description: A sentence about this post.
+categories: [Personal]
+tags: [Notes]
+---
 
 Write your post here using Markdown.
 ```
 
-Set `Draft: true` in the metadata to exclude a post. Sample posts are clearly labeled and can be replaced. Update `site.json` for your name, introduction and GitHub link. The template and stylesheet are in `build.py` and `assets/style.css`.
+The two existing sample posts remain explicitly labeled. Remove `demo: true` and the sample notice when replacing them with your own writing. Create unpublished drafts in `source/_drafts/`, rather than `source/_posts/`. Future posts are excluded until their publication date.
 
-## Publish on GitHub Pages
+## Publish
 
-Repository: https://github.com/HuShuRuii/HuShuRuii.github.io
-
-Website: https://hushuruii.github.io/
-
-Pages publishes the generated `gh-pages` branch. After editing posts:
+With a working GitHub CLI login (`gh auth login`):
 
 ```sh
-.venv/bin/python publish.py
-git add posts site.json assets build.py publish.py README.md
-git commit -m "Update homepage and blog"
+npm run build
+git add _config.yml _config.cosmos.yml source package.json package-lock.json build.py publish.py README.md vendor tools .gitignore .gitattributes
+git commit -m "Update profile and blog"
 git push origin main
+python3 publish.py
 ```
 
-`publish.py` builds all non-draft Markdown posts and updates the `gh-pages` branch without force pushing. It requires a working GitHub login and a Git author identity. The source stays on `main`.
+`publish.py` rebuilds and pushes the generated output to `gh-pages` without force pushing. GitHub Pages publishes that branch. Source stays on `main`; generated files and dependencies are not tracked there.
 
-The `.openai` directory is excluded from GitHub: it belongs to an earlier, unpublished Sites registration and is not needed for GitHub Pages. A GitHub Actions workflow is available locally in `pages-workflow.example.yml`; using it would require workflow write permissions and switching Pages to GitHub Actions.
+The ignored `.openai` directory is unrelated to GitHub Pages. The original Python template was replaced by Hexo. `pages-workflow.example.yml` is an optional workflow example; it is not an active workflow.

@@ -1,0 +1,12 @@
+.experience-entry{padding:1.5rem 0;border-top:1px solid var(--rule)}
+.experience-entry h3{margin:.35rem 0 .3rem}
+.prose .experience-period{font-size:.875rem;color:var(--muted);margin:0;line-height:1.7}
+.prose .experience-role{margin:.25rem 0 .8rem;font-weight:500}
+.incoming-label{display:inline-block;margin-left:.6rem;padding:.1rem .55rem;border:1px solid currentColor;border-radius:3px;font-size:.75rem;color:var(--accent)}
+.prose .coursework{font-size:.9375rem;color:var(--muted)}
+.skills-list{margin:1.5rem 0}.skills-list>div{display:grid;grid-template-columns:8rem 1fr;gap:1rem;padding:.8rem 0;border-top:1px solid var(--rule)}.skills-list dt{font-weight:600}.skills-list dd{margin:0}
+@media(max-width:600px){.skills-list>div{grid-template-columns:1fr;gap:.2rem}.incoming-label{margin-left:.3rem}}
+/* Keep the upstream editorial layout, with text-only directional links. */
+.hero-links .icon,.entry-arrow,.profile-contact-row>.icon:last-child,.article-back .icon{display:none}
+.entry{grid-template-columns:minmax(0,1fr)}
+.profile-facts dt,.profile-contact-value,.entry-meta,.article-meta{font-size:.875rem}

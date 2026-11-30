@@ -3,3 +3,6 @@ __pycache__/
 dist/
 .DS_Store
 .openai/
+node_modules/
+db.json
+.deploy_git/
