@@ -72,7 +72,7 @@ style:
     body_size: 17px
     body_mobile_size: 16px
 custom:
-  css: [/css/personal.css]
+  css: [/css/personal.css?v=mirror-1]
   before_content: |
     <p class="home-kicker">Hong Kong <span>/</span> Quant &amp; macro</p>
   after_content: |
