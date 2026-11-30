@@ -1,4 +1,4 @@
-# Shurui Hu's homepage & blog
+# shuruihu's homepage & blog
 
 Website: https://hushuruii.github.io/
 
@@ -62,3 +62,7 @@ python3 publish.py
 `publish.py` rebuilds and pushes the generated output to `gh-pages` without force pushing. GitHub Pages publishes that branch. Source stays on `main`; generated files and dependencies are not tracked there.
 
 The ignored `.openai` directory is unrelated to GitHub Pages. The original Python template was replaced by Hexo. `pages-workflow.example.yml` is an optional workflow example; it is not an active workflow.
+
+## Market Thoughts and brand marks
+
+`/markets/` is a dedicated Market Thoughts page. Its content is in `source/_content/markets.html`; it starts empty. The About page uses locally stored SVG marks from the official [HKUST website](https://hkust.edu.hk/) and [Squarepoint website](https://www.squarepoint-capital.com/). Junson and Youmeili use typography rather than unverified logo artwork.

@@ -2,7 +2,7 @@
   "name": "shurui-personal-homepage",
   "version": "2.0.0",
   "private": true,
-  "description": "Shurui Hu's personal website and blog, using the Cosmos Hexo theme.",
+  "description": "shuruihu's personal website and blog, using the Cosmos Hexo theme.",
   "scripts": {
     "build": "hexo clean && hexo generate && node tools/finish-build.cjs",
     "dev": "hexo server --ip 127.0.0.1 --port 8765",

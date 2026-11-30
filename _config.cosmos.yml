@@ -1,32 +1,29 @@
 brand:
-  title: Shurui Hu
+  title: shuruihu
   favicon: /images/favicon.svg
 home:
   mode: cover
   header: true
   footer: true
-  title: Hello, I’m
-  aside: Shurui.
-  description: Quantitative Finance & Mathematics at HKUST. Interested in quant and macro research, and aspiring to build a career in the hedge fund industry.
-  image:
-    src: /images/research-sketch.svg
-    alt: A conceptual graph of observations, a model curve, and macro cycles.
-    width: 640
-    height: 560
+  title: shuruihu
+  aside: ''
+  description: HKUST Quantitative Finance & Mathematics. Quant and macro research; working toward a career in hedge funds.
   links:
-    - { route: about, label: About & experience, icon: '' }
-    - { route: blog, label: Read my notes, icon: '' }
+    - { route: about, label: Experience, icon: '' }
+    - { url: /markets/, label: Market Thoughts, icon: '' }
 navigation:
   - { route: home, label: Home }
-  - { route: about, label: About & experience }
+  - { route: about, label: About }
+  - { url: /markets/, label: Market Thoughts }
   - { route: blog, label: Writing }
+  - { url: /shelf/, label: Books & Music }
 about:
-  title: About me.
-  aside: Quant, macro & what’s next.
-  introduction: Research interests, experience, and the path ahead.
+  title: About
+  aside: ''
+  introduction: ''
   file: _content/about.html
   profile:
-    name: Ben (Shurui) Hu
+    name: shuruihu
     facts:
       - { label: Based in, value: Hong Kong }
       - { label: Studying, value: HKUST · Class of 2028 }
@@ -35,7 +32,7 @@ about:
     contacts:
       - { label: GitHub, url: 'https://github.com/HuShuRuii', value: '@HuShuRuii' }
 listing:
-  title: Notes & writing
+  title: Writing
   title_period: false
   categories: false
   counts: false
@@ -46,22 +43,56 @@ post:
   categories: true
   reading_note: ''
   comments: false
-  signoff: Thanks for reading.
+  signoff: ''
 footer:
   since: 2026
-  author: Shurui Hu
-  text: 'Built with <a href="https://github.com/cweiai/hexo-theme-cosmos">Cosmos</a> &amp; Hexo.'
+  author: shuruihu
+  text: '<a href="https://github.com/cweiai/hexo-theme-cosmos">Cosmos</a>'
+pages:
+  custom:
+    - path: markets
+      title: Market Thoughts
+      file: _content/markets.html
+    - path: shelf
+      title: Books & Music
+      file: _content/shelf.html
 style:
+  colors:
+    paper: '#f7f7f2'
+    paper_low: '#ededE6'
+    ink: '#202723'
+    muted: '#626a63'
+    accent: '#355845'
+    honey: '#e5e8db'
+    rule: '#d4d8cd'
   layout:
-    prose_width: 72ch
+    prose_width: 76ch
     about_gap: 72px
   typography:
     body_size: 17px
     body_mobile_size: 16px
 custom:
   css: [/css/personal.css]
+  after_content: |
+    <section class="background-strip shell" aria-label="Education and experience">
+      <div class="background-caption">Education &amp; experience</div>
+      <a class="background-org" href="/about/#education-heading">
+        <img class="background-logo hkust-logo" src="/images/marks/hkust.svg" alt="HKUST" width="187" height="60">
+        <span>Quantitative Finance &amp; Mathematics</span>
+      </a>
+      <a class="background-org" href="/about/#experience-heading">
+        <span class="junson-wordmark">JUNSON <small>CAPITAL</small></span>
+        <span>Quantitative Analyst Intern · 2026</span>
+      </a>
+      <a class="background-org" href="/about/#experience-heading">
+        <img class="background-logo squarepoint-logo" src="/images/marks/squarepoint.svg" alt="Squarepoint" width="288" height="68.5">
+        <span>Incoming Quant Research · Summer 2027</span>
+      </a>
 
 search:
   enabled: false
 labels:
   empty: New writing will appear here.
+
+motion:
+  enabled: false
