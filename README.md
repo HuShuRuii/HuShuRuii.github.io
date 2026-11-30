@@ -30,6 +30,19 @@ Set `Draft: true` in the metadata to exclude a post. Sample posts are clearly la
 
 ## Publish on GitHub Pages
 
-Push this folder to a new repository (for a root homepage, name it `HuShuRuii.github.io`). In the repository's **Settings → Pages**, select **GitHub Actions** as the build source. The included workflow builds and publishes the site on pushes to `main`, or can be started manually. Relative asset URLs also support a project repository.
+Repository: https://github.com/HuShuRuii/HuShuRuii.github.io
 
-The .openai directory is excluded from GitHub: it belongs to an earlier, unpublished Sites registration and is not needed for GitHub Pages.
+Website: https://hushuruii.github.io/
+
+Pages publishes the generated `gh-pages` branch. After editing posts:
+
+```sh
+.venv/bin/python publish.py
+git add posts site.json assets build.py publish.py README.md
+git commit -m "Update homepage and blog"
+git push origin main
+```
+
+`publish.py` builds all non-draft Markdown posts and updates the `gh-pages` branch without force pushing. It requires a working GitHub login and a Git author identity. The source stays on `main`.
+
+The `.openai` directory is excluded from GitHub: it belongs to an earlier, unpublished Sites registration and is not needed for GitHub Pages. A GitHub Actions workflow is available locally in `pages-workflow.example.yml`; using it would require workflow write permissions and switching Pages to GitHub Actions.
