@@ -1,29 +1,48 @@
-.experience-entry{padding:1.5rem 0;border-top:1px solid var(--rule)}
-.experience-entry h3{margin:.35rem 0 .3rem}
-.prose .experience-period{font-size:.875rem;color:var(--muted);margin:0;line-height:1.7}
-.prose .experience-role{margin:.25rem 0 .8rem;font-weight:500}
-.incoming-label{display:inline-block;margin-left:.6rem;padding:.1rem .55rem;border:1px solid currentColor;border-radius:3px;font-size:.75rem;color:var(--accent)}
-.prose .coursework{font-size:.9375rem;color:var(--muted)}
-.skills-list{margin:1.5rem 0}.skills-list>div{display:grid;grid-template-columns:8rem 1fr;gap:1rem;padding:.8rem 0;border-top:1px solid var(--rule)}.skills-list dt{font-weight:600}.skills-list dd{margin:0}
-@media(max-width:600px){.skills-list>div{grid-template-columns:1fr;gap:.2rem}.incoming-label{margin-left:.3rem}}
-/* Keep the upstream editorial layout, with text-only directional links. */
+/* Site-owned refinements; Cosmos runtime and original assets stay unchanged. */
+:root{font-synthesis:none}
+.site-header{min-height:92px}.brand-title{font-size:24px;letter-spacing:-1px}
+.site-nav a{font-size:15px}.site-nav a::after{height:1px}
+.hero-stage{min-height:460px;display:block;padding-block:76px 64px}
+.hero-copy{max-width:100%}
+.hero h1{font-size:clamp(64px,10vw,136px);letter-spacing:-.07em;line-height:1.02;font-weight:500}
+.hero-description{margin:30px 0 0;max-width:52ch;font-size:19px;line-height:1.65}
+.hero-links{margin:30px 0 0;gap:32px}.cover-link{min-height:44px;min-width:0;font-size:16px}
 .hero-links .icon,.entry-arrow,.profile-contact-row>.icon:last-child,.article-back .icon{display:none}
+.background-strip{display:none}
+.is-home .background-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;padding:28px 0 48px;border-top:1px solid var(--rule)}
+.background-caption{grid-column:1/-1;font:14px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--muted)}
+.background-org{display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:18px;text-decoration:none;min-height:88px}
+.background-logo{width:150px;height:42px;object-fit:contain;object-position:left center}
+.background-org>span:last-child{font-size:14px;line-height:1.6;color:var(--muted)}
+.squarepoint-logo{filter:grayscale(1) brightness(.35)}
+.junson-wordmark{display:flex;align-items:baseline;gap:8px;height:42px;padding-top:8px;font:600 23px/1.2 Georgia,serif;letter-spacing:1px;color:var(--ink)}
+.junson-wordmark small{font:11px/1.2 ui-sans-serif,Arial,sans-serif;letter-spacing:1.8px}
+.about-heading{padding-block:54px 34px}.about-heading h1{font-size:clamp(40px,5vw,64px);letter-spacing:-.045em}
+.about-layout{padding-top:30px}.prose h2{letter-spacing:-.035em}
+.profile-facts dt,.profile-contact-value,.entry-meta,.article-meta{font-size:14px}
+.prose .research-focus{padding:0;margin:1rem 0;border:0}
+.profile-sections{display:flex;flex-wrap:wrap;gap:12px 22px;margin:24px 0 36px;padding:14px 0;border-block:1px solid var(--rule)}
+.profile-sections a{font-size:15px;text-decoration:none}.profile-sections a:hover{text-decoration:underline}
+.experience-entry{padding:24px 0;border-top:1px solid var(--rule)}
+.org-heading{display:flex;align-items:center;gap:18px;margin:12px 0}
+.prose .org-heading h3{margin:0;font-size:22px;line-height:1.35;letter-spacing:-.025em}
+.org-logo{display:block;flex:0 0 100px;width:100px;height:34px;object-fit:contain;object-position:left center}
+.org-initial{display:grid;place-items:center;flex:0 0 100px;width:100px;height:34px;font:italic 34px/1 Georgia,serif;color:var(--muted)}
+.prose .experience-period{font:14px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--muted);margin:0}
+.prose .experience-role{margin:4px 0 10px;font-size:16px;font-weight:500}
+.prose .experience-summary{font-size:16px;line-height:1.75;margin:8px 0 0;color:var(--muted)}
+.incoming-label{display:inline-block;margin-left:8px;color:var(--accent);font-size:13px}
+.prose .coursework{font-size:15px;color:var(--muted)}
+.skills-list{margin:24px 0}.skills-list>div{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:12px 0;border-top:1px solid var(--rule)}.skills-list dt{font-weight:500}.skills-list dd{margin:0}
 .entry{grid-template-columns:minmax(0,1fr)}
-.profile-facts dt,.profile-contact-value,.entry-meta,.article-meta{font-size:.875rem}
+.market-topics{font:14px/1.8 ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--muted);padding-bottom:24px;border-bottom:1px solid var(--rule)}
+.market-empty{margin:48px 0 120px!important;color:var(--muted)}
+.site-footer{font-size:13px}.site-footer .back-top .icon{display:none}
+@media(max-width:720px){.site-header{min-height:80px}.hero-stage{min-height:0;display:block;padding-block:54px 46px}.hero h1{font-size:clamp(62px,15vw,98px)}.hero-description{font-size:17px;margin-top:24px}.hero-links{gap:24px;margin-top:24px}.is-home .background-strip{grid-template-columns:1fr;gap:0;padding:20px 0 30px}.background-caption{padding-bottom:12px}.background-org{display:grid;grid-template-columns:140px minmax(0,1fr);align-items:center;min-height:84px;padding:18px 0;gap:16px;border-bottom:1px solid var(--rule)}.background-org:last-child{border:0}.background-logo{width:130px;height:38px}.junson-wordmark{font-size:19px;gap:6px}.junson-wordmark small{font-size:9px}.background-org>span:last-child{font-size:14px}.about-heading{padding-block:38px 24px}.about-heading h1{font-size:44px}.org-heading{gap:14px;align-items:flex-start}.org-logo,.org-initial{width:76px;flex-basis:76px;height:30px}.prose .org-heading h3{font-size:20px}.skills-list>div{grid-template-columns:1fr;gap:4px}.market-empty{margin-bottom:80px!important}}
 
-/* A compact biography heading and quick links for the longer experience page. */
-.about-heading h1{font-size:clamp(2.75rem,5.8vw,5rem)}
-.prose .research-focus{border-left:2px solid var(--accent);padding-left:1.2rem;margin:1.5rem 0}
-.profile-sections{display:flex;flex-wrap:wrap;gap:.7rem 1.4rem;margin:1.7rem 0 2.5rem;padding:1rem 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
-.profile-sections a{font-size:.9375rem;text-decoration:none;border-bottom:1px solid transparent}
-.profile-sections a:hover{border-bottom-color:currentColor}
-@media(max-width:600px){.about-heading h1{font-size:clamp(2.4rem,9vw,3.4rem)}.profile-sections{gap:.6rem 1.2rem}}
-
-/* Let the research drawing sit beside the introduction without overlap. */
-.hero-stage{min-height:620px;grid-template-columns:1.1fr 1fr;gap:48px;padding-block:64px}
-.hero-illustration{position:static;transform:none;grid-column:2;grid-row:1;width:100%;margin:0}
-.hero-description{margin-left:0;max-width:43ch}
-.hero-links{margin-left:0;gap:28px;margin-top:36px}
-.hero h1>em{margin-left:32px}
-@media(max-width:980px) and (min-width:721px){.hero-stage{gap:24px}.hero-illustration{width:100%}}
-@media(max-width:720px){.hero-stage{min-height:0;padding-block:48px;gap:24px}.hero-copy{order:0}.hero-illustration{order:1;width:min(100%,480px);align-self:center}.hero-description{margin-left:0}.hero-links{margin-left:0}.hero h1>em{margin-left:24px}}
+.prose .org-heading .org-logo{width:42px;height:42px;flex-basis:42px;margin:0;object-position:center}
+.org-initial{width:42px;flex-basis:42px;height:42px;font-size:32px}
+.org-heading{gap:18px;align-items:center}
+@media(max-width:720px){.org-heading{gap:14px}.prose .org-heading .org-logo,.org-initial{width:36px;height:36px;flex-basis:36px}}
+.personal-shelf{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-bottom:100px}.personal-shelf h2{font-size:26px;margin:0 0 24px;padding-bottom:18px;border-bottom:1px solid var(--rule)}.shelf-empty{font-size:16px;color:var(--muted)}
+@media(max-width:720px){.personal-shelf{grid-template-columns:1fr;gap:40px;margin-bottom:60px}}
