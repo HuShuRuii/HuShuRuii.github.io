@@ -29,6 +29,8 @@ about:
       - { label: Studying, value: HKUST · Class of 2028 }
       - { label: Interests, value: Quantitative & macro research }
     contacts:
+      - { label: WeChat, value: '+86 173 0122 1732' }
+      - { label: Phone · Hong Kong, url: 'tel:+85270102495', value: '+852 7010 2495' }
       - { label: GitHub, url: 'https://github.com/HuShuRuii', value: '@HuShuRuii' }
 listing:
   title: Writing
