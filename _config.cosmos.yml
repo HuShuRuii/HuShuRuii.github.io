@@ -7,7 +7,7 @@ home:
   footer: true
   title: shuruihu
   aside: ''
-  description: I study Quantitative Finance and Mathematics at HKUST. I’m interested in quant and macro research and working toward a career in hedge funds.
+  description: I study quantitative finance and mathematics at HKUST. I’m drawn to quant and macro research, especially where they meet.
   links:
     - { route: about, label: About me, icon: '' }
     - { url: /markets/, label: Market Thoughts, icon: '' }
@@ -73,12 +73,12 @@ style:
     body_size: 17px
     body_mobile_size: 16px
 custom:
-  css: [/css/personal.css?v=contour-4]
-  js: [/js/cover-art.js]
+  css: [/css/personal.css?v=editorial-5]
+  js: [/js/cover-art.js?v=2]
   before_content: |
     <p class="home-kicker shell">Hong Kong <span></span> Quant &amp; macro</p>
   after_content: |
-    <div class="cover-art" aria-hidden="true"><canvas id="cover-art" width="1120" height="900"></canvas></div>
+    <div class="cover-art" aria-hidden="true"><canvas data-contour width="1120" height="900"></canvas></div>
     <aside class="home-margin shell" aria-label="Incoming role">
       <a href="/about/#experience-heading"><img class="squarepoint-wordmark" src="/images/marks/squarepoint.svg" alt="Squarepoint Capital" width="288" height="69"></a>
       <p>Incoming Quantitative Research Intern <span>Systematic Rates</span></p>
@@ -95,7 +95,7 @@ custom:
 search:
   enabled: false
 labels:
-  empty: New writing will appear here.
+  empty: No essays published yet.
 
 motion:
   enabled: false
