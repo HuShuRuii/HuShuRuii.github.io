@@ -1,5 +1,5 @@
 (() => {
-  const canvas = document.querySelector('.is-home #cover-art');
+  const canvas = document.querySelector('.is-home .cover-art [data-contour], .market-contour[data-contour]');
   const context = canvas?.getContext('2d');
   if (!context) return;
 
