@@ -229,9 +229,23 @@
 .prose .reading-entry h4 { font: 400 clamp(27px, 4vw, 44px)/1.16 var(--serif); letter-spacing: -.035em; margin: 0 0 8px; }
 .prose .reading-entry h4 a { color: var(--ink); text-decoration: none; }
 .prose .reading-entry h4 a:hover { color: var(--rust); text-decoration: underline; }
-.prose .reading-entry p, .prose .album-shelf p { margin: 0; color: var(--muted); }
+.prose .reading-entry p { margin: 0; color: var(--muted); }
 .prose .reading-entry .book-meta { font-size: .875rem; margin-top: 3px; }
 .album-shelf { margin-top: 44px; }
+.prose .album-list { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--rule); }
+.prose .album-list li { margin: 0; padding: 0; border-top: 1px solid var(--rule); }
+.prose .album-list a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 14ch;
+  gap: 12px 28px;
+  align-items: baseline;
+  padding: 14px 0;
+  color: var(--ink);
+  text-decoration: none;
+}
+.album-title { font: 400 clamp(23px, 3.1vw, 36px)/1.2 var(--serif); letter-spacing: -.03em; }
+.album-artist { color: var(--muted); font-size: .9375rem; }
+.album-list a:hover .album-title { color: var(--rust); text-decoration: underline; text-underline-offset: .13em; }
 .entry { grid-template-columns: minmax(0, 1fr); }
 .site-footer { font-size: 13px; }
 .site-footer .back-top .icon { display: none; }
@@ -283,5 +297,6 @@ a:focus-visible{outline:2px solid currentColor;outline-offset:5px}
 
 @media (max-width: 520px) {
   .prose .fiction-shelf { grid-template-columns: 1fr; gap: 8px; }
+  .prose .album-list a { grid-template-columns: 1fr; gap: 3px; }
   .prose .book-jacket { min-height: 110px; gap: 12px; padding-left: 26px; }
 }
