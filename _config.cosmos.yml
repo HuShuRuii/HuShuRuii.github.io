@@ -7,7 +7,7 @@ home:
   footer: true
   title: shuruihu
   aside: ''
-  description: I study quantitative finance and mathematics at HKUST. I’m drawn to quant and macro research, especially where they meet.
+  description: I’m interested in quantitative research, macro markets, and literature.
   links:
     - { route: about, label: About me, icon: '' }
     - { url: /markets/, label: Market Thoughts, icon: '' }
@@ -26,8 +26,6 @@ about:
     name: shuruihu
     facts:
       - { label: Based in, value: Hong Kong }
-      - { label: Studying, value: HKUST · Class of 2028 }
-      - { label: Interests, value: Quantitative & macro research }
     contacts:
       - { label: WeChat, value: '+86 173 0122 1732' }
       - { label: Phone · Hong Kong, url: 'tel:+85270102495', value: '+852 7010 2495' }
