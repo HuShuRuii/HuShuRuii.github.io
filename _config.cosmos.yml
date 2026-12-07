@@ -71,7 +71,7 @@ style:
     body_size: 17px
     body_mobile_size: 16px
 custom:
-  css: [/css/personal.css?v=editorial-5]
+  css: [/css/personal.css?v=editorial-6]
   js: [/js/cover-art.js?v=2]
   before_content: |
     <p class="home-kicker shell">Hong Kong <span></span> Quant &amp; macro</p>
